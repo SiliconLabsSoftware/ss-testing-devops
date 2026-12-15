@@ -2,7 +2,7 @@
 
 > ⚠️ **TEMPORARY TEST REPOSITORY. DO NOT USE, FORK, OR COPY FROM THIS REPO.**
 
-This repository exists only to evaluate GitHub secret scanning and push protection for public repositories in the SiliconLabsSoftware organization, as part of Jira ticket [GGC-280](https://siliconlabs.atlassian.net/browse/GGC-280).
+This repository exists only to evaluate GitHub secret scanning and push protection for public repositories in the SiliconLabsSoftware organization.
 
 ## Purpose
 
